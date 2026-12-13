@@ -1,10 +1,11 @@
 # 👋 Hi, I'm CHARIFI Saad  
-### **Student in Data Scientist | Quantitative Finance | Machine Learning | Algo Trading | Investment profession | CFA Candidate |**
+### **Student in Data Scientist and IA | Quantitative Finance | Machine Learning | deep learning | Intersted in investment profession | preparation for CFA level 1  |**
 
-Je suis etudiant en  ingénieurie  informatique  en Data Science passionné par la **finance comportementale**,  
+Je suis etudiant en  ingénieurie  informatique  en Big Data & IA passionné par l'intéligence artificielle et la **finance comportementale**,  
 l’**algo trading (medium frequency)**, la **modélisation des risques**, et le **machine learning appliqué aux marchés financiers**.
 
 Je travaille sur des dizaines de projets autour :  
+- de l'**intéligence artificielle (agentic , predictive , generative )
 - du **trading algorithmique**,  
 - de la **prévision des séries temporelles**,  
 - du **risk management**,  
@@ -15,7 +16,9 @@ Je prépare actuellement le **CFA**, et j’oriente ma carrière vers les domain
 ---
 
 ## 🧠 Domaines d’expertise
-- **Machine Learning & Deep Learning** (Time Series, Forecasting, NLP)
+- **Machine Learning & Deep Learning** (Time Series, Forecasting , prediction & classification )
+- ** Generative IA : RAG , LLM (fine-tunning) LORa , QLora , SFT ,transformers , NLP 
+- ** Aentic IA : langchain , langgraph , langsmith , N8N
 - **Finance Quantitative** (Alpha research, volatilité, pricing)
 - **Algo Trading** (Medium Frequency, backtesting, optimization)
 - **Risk Modeling** (VaR, ES, Monte Carlo, GARCH)
@@ -24,20 +27,21 @@ Je prépare actuellement le **CFA**, et j’oriente ma carrière vers les domain
 ---
 
 ## 🛠️ Technologies & Outils
-**Langages :** Python, SQL, R ,mql5 , C++ , 
+**Langages :** Python, NoSQL,,mql5 , 
 **Librairies ML :** Scikit-Learn, TensorFlow, PyTorch, XGBoost  
-**Finance :** TA-Lib, Statsmodels, yFinance, AlphaVantage
-**Data :** Pandas, NumPy, Matplotlib, Seaborn  
+**Finance :** TA-Lib, Statsmodels, yFinance,
+**Data :** Pandas, NumPy, Matplotlib, Seaborn  ,joblib , tensors , transformers , self-attetion 
 **Plateformes :** Google Colab, Jupyter, GitHub ,SPSS , MetaTrader_5 ,
-**Autres :** APIs Finance,12 data , Docker (basique), Git
+**Autres :** APIs Finance,12 data , Docker , Git/github , 
 
 ---
 
 ## 📈 Centres d’intérêt
+- IA 
 - Trading algorithmique (MF/HF)  
-- Optimisation de stratégies  
+- Optimisation de stratégies using DL & IA  
 - Modèles comportementaux & sentiment analysis  
-- Gestion des risques  
+- Gestion des risques  (statistics)
 - Systèmes automatisés d’investissement  
 
 ---
@@ -45,7 +49,7 @@ Je prépare actuellement le **CFA**, et j’oriente ma carrière vers les domain
 ## 🔗 Me contacter
 - **LinkedIn :** https://www.linkedin.com/in/saad-charifi-868030314/
 - **Email :** Charifisaad123@gmail.com  
-- (Portfolio & projets publics bientôt disponibles)
+-** Portfolio:** https://charifi-saad.com/
 
 ---
 
