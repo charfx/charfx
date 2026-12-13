@@ -17,8 +17,8 @@ Je prépare actuellement le **CFA**, et j’oriente ma carrière vers les domain
 
 ## 🧠 Domaines d’expertise
 - **Machine Learning & Deep Learning** (Time Series, Forecasting , prediction & classification )
-- **Generative IA : RAG , LLM (fine-tunning) LORa , QLora , SFT ,transformers , NLP 
-- **Aentic IA : langchain , langgraph , langsmith , N8N
+- **Generative IA : RAG , LLM (fine-tunning) LORa , QLora , SFT ,transformers , NLP )
+- **Aentic IA : langchain , langgraph , langsmith , N8N)
 - **Finance Quantitative** (Alpha research, volatilité, pricing)
 - **Algo Trading** (Medium Frequency, backtesting, optimization)
 - **Risk Modeling** (VaR, ES, Monte Carlo, GARCH)
